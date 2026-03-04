@@ -1,5 +1,5 @@
 {
-  "name": "scan-mcp",
+  "name": "@iflow-mcp/jacksenechal-scan-mcp",
   "version": "0.2.1",
   "mcpName": "io.github.jacksenechal/scan-mcp",
   "private": false,
@@ -24,7 +24,7 @@
     "verify": "npm run lint && npm run typecheck && npm test"
   },
   "bin": {
-    "scan-mcp": "bin/scan-mcp"
+    "iflow-mcp_jacksenechal-scan-mcp": "bin/scan-mcp"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "*",

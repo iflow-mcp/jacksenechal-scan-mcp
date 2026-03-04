@@ -1,0 +1,13 @@
+2026-03-04 03:02:41 [START] 开始执行任务
+2026-03-04 03:02:48 [INFO] 项目类型判断: 使用@modelcontextprotocol/sdk，支持stdio和Streamable HTTP协议，是MCP服务端项目
+2026-03-04 03:02:48 [INFO] 不是SKILL项目
+2026-03-04 03:02:48 [INFO] 不是MCP代理服务
+2026-03-04 03:02:48 [INFO] 项目未过期
+2026-03-04 03:02:51 [INFO] 语言类型: nodejs
+2026-03-04 03:02:53 [INFO] npm合规性检查: 项目内容合规，未发现违规内容
+2026-03-04 03:03:00 [INFO] 开始修改package.json
+2026-03-04 03:03:26 [INFO] 包名: @iflow-mcp/jacksenechal-scan-mcp
+2026-03-04 03:03:26 [INFO] bin key: iflow-mcp_jacksenechal-scan-mcp
+2026-03-04 03:03:40 [INFO] 开始本地测试
+2026-03-04 03:03:48 [SUCCESS] 本地测试成功，识别到8个工具
+2026-03-04 03:03:48 [INFO] 本地测试环境变量: 无需额外环境变量
